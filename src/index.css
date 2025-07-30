@@ -243,7 +243,7 @@
   /* High contrast text for better visibility */
   .high-contrast-text {
     color: #f8fafc;
-    text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 2px 4px rgba(0, 0, 0, 0.6);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
   }
 
   /* Enhanced project description styling */
